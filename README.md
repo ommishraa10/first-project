@@ -1,2 +1,4 @@
 # first-project
-</br>hello world
+</br>
+hello world.
+learning git
